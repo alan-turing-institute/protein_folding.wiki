@@ -15,6 +15,7 @@ There are 3 main modules in Grasshopper:
 2. The State Data parser, which is used to parse and visualise the State data deriving from the experiments
 3. and the UI module, which is creating the Grasshopper real-time Interface using the open source plug-in Human-UI. 
 
+![3 modlues](https://github.com/alan-turing-institute/protein_folding/blob/main/media/3modules.jpg)
 
 
 ## Advantages and Limitations of Rhino Grasshopper for this project 
