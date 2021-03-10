@@ -31,4 +31,7 @@ Finally the last step is to activate the Interface of the app on the interface s
 
 ![toggle](https://github.com/alan-turing-institute/protein_folding/blob/main/media/toggle.jpg)
 
+## Main Diagram
+![diagram](https://github.com/alan-turing-institute/protein_folding/blob/main/media/diagram.jpg)
+
 ## Advantages and Limitations of Rhino Grasshopper for this project 
