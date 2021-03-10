@@ -17,7 +17,7 @@ There are 3 main modules in Grasshopper:
 
 ![diagram](https://github.com/alan-turing-institute/protein_folding/blob/main/media/diagram.jpg)
 
-Here is how teh modules are structured inside the code editor in Grasshopper: 
+Here is how the modules are structured inside the code editor in Grasshopper: 
 ![3 modlues](https://github.com/alan-turing-institute/protein_folding/blob/main/media/3modules.jpg)
 
 The first step is to input the path of the 2 PDB state files in the "Parse PDB" section (active and inactive). This can easily be done by double-clicking and editing the text box with the path module on the far left and input the right path to your files.
