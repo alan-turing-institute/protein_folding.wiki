@@ -17,6 +17,7 @@ There are 3 main modules in Grasshopper:
 
 ![3 modlues](https://github.com/alan-turing-institute/protein_folding/blob/main/media/3modules.jpg)
 
+![diagram](https://github.com/alan-turing-institute/protein_folding/blob/main/media/diagram.jpg)
 
 The first step is to input the path of the 2 PDB state files in the "Parse PDB" section (active and inactive). This can easily be done by double-clicking and editing the text box with the path module on the far left and input the right path to your files.
 
@@ -31,7 +32,5 @@ Finally the last step is to activate the Interface of the app on the interface s
 
 ![toggle](https://github.com/alan-turing-institute/protein_folding/blob/main/media/toggle.jpg)
 
-## Main Diagram
-![diagram](https://github.com/alan-turing-institute/protein_folding/blob/main/media/diagram.jpg)
 
 ## Advantages and Limitations of Rhino Grasshopper for this project 
