@@ -35,3 +35,18 @@ Finally the last step is to activate the Interface of the app on the interface s
 
 
 ## Advantages and Limitations of Rhino Grasshopper for this project 
+
+Advantages:
+1. One the most powerful 3D visualisation engines currently available. For images, animation, video and 3D interactive content. 
+2. Its the top Parametric/Procedural 3D engine, community driven using the open source Grasshopper engine for the generation of 3D content using simple visual language and with great documentation. 
+3. Python Integration.
+4. Available open source, ready-made modules for 3D visualisation and libraries for scientific visualisation of proteins (Alba).
+5. Customisable open source UI engine  (Human UI).
+6. Tool to create quick sketches of interactive 3D content. 
+
+Limitations: 
+1. Though Grasshopper is free and open source, Rhino is not freely available. (free for academics upon request)
+2. Not stand-alone, requires installation of Rhino 3D, though there are available free online viewers to run grasshopper scripts.  
+3. Version control may be tricky to standardise.
+4. Human UI is not currently available for Mac users. 
+   
