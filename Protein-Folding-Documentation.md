@@ -5,7 +5,7 @@ This Page is a documentation on how to configure or modify the Protein Generator
 -	Create custom slices of chains of Amino Acids. 
 -	Visualise Heavy water data
 -	Configure protein visualisations (2 LODs)
--	Animate between 2 states
+-	Mask slices based on AA order
 -	UI
 
 
