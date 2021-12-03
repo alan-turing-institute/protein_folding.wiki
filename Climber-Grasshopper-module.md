@@ -1,6 +1,6 @@
 ### How to install and Deploy the Climber-Grasshopper Module
 
-1. Sign up and Download the latest SimTK Climber for **Linux** from the [SimTK](https://simtk.org/projects/climber) website
-2. Clone or Download the repository. (climber-Grasshoper branch)
+1. Clone or Download the repository. (climber-Grasshoper branch)
+2. Sign up and Download the latest SimTK Climber for **Linux** from the [SimTK](https://simtk.org/projects/climber) website
 4. Extract the contents of the downloaded Climber to the "Climber" folder inside the cloned repository
 5. Download and install Docker 
