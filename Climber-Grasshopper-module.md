@@ -5,7 +5,8 @@
 4. Extract the contents of the downloaded Climber to the "Climber" folder inside the cloned repository
 5. Download and install Docker 
 6. Log in to dockerhub 
-```
-docker login
-```
-add credentials for climberapp
+> ```
+> docker login
+> ```
+> add credentials for climberapp
+7. pull docker image ```docker pull climberapp/climber-test:latest```
