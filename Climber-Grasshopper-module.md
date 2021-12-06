@@ -8,3 +8,4 @@
 ** add credentials for climberapp
 7. pull docker image ```docker pull climberapp/climber-test:latest```
 8. run docker container ```docker run climberapp/climber-test:latest```
+9. Mount RUN101 folder in the Climber/examples path in the container  ```docker run -v "%cd%\RUN101":/usr/src/Climber/examples/RUN101 -it climberapp/climber-test:latest bash```
