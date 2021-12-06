@@ -7,3 +7,4 @@
 6. Log in to dockerhub ```docker login```
 ** add credentials for climberapp
 7. pull docker image ```docker pull climberapp/climber-test:latest```
+8. run docker container ```docker run climberapp/climber-test:latest```
