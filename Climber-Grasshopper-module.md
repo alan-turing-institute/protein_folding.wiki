@@ -7,7 +7,7 @@
 4. Sign up and Download the latest SimTK Climber for **Linux** from the [SimTK](https://simtk.org/projects/climber) website.
 5. Extract the contents of the downloaded Climber to the "Climber" folder inside the cloned repository.
 6. Download and install Docker.
-7. Log in to dockerhub ```docker login```.
+7. Open CMD and Log in to dockerhub ```docker login```.
 ** add credentials for climberapp.
 8. pull docker image ```docker pull climberapp/climber-test:latest```.
 9. run docker container ```docker run climberapp/climber-test:latest```.
