@@ -7,9 +7,8 @@
 4. Sign up and Download the latest SimTK Climber for **Linux** from the [SimTK](https://simtk.org/projects/climber) website.
 5. Extract the contents of the downloaded Climber to the "Climber" folder inside the cloned repository.
 6. Download and install Docker.
-7. Open CMD and Log in to dockerhub ```docker login```.
-** add credentials for climberapp.
-8. pull docker image ```docker pull climberapp/climber-test:latest```.
+7. Open CMD and cd to the RUN 101 folder in the repository. 
+8. Log in to dockerhub ```docker login``` (add credentials for climberapp) and pull docker image ```docker pull climberapp/climber-test:latest```.
 9. run docker container ```docker run climberapp/climber-test:latest```.
 10. Mount RUN101 folder which is found in the repository in the Climber/examples path in the container using  ```docker run -v "%cd%\RUN101":/usr/src/Climber/examples/RUN101 -it climberapp/climber-test:latest bash```.
 11. The previous command line should also run the container's bash line. Navigate to the mounted RUN101 folder in the container: ```cd usr/src/Climber/examples/RUN101```.
