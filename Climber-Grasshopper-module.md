@@ -9,10 +9,10 @@
 6. Download and install Docker.
 7. Open CMD and cd to the "climber-docker" folder in the repository. 
 8. Log in to dockerhub ```docker login``` (add credentials for climberapp) and pull docker image ```docker pull climberapp/climber-test:latest```.
-9. run docker container ```docker run climberapp/climber-test:latest```.
-10. Mount RUN101 folder which is found in the repository main path in the container using  ```docker run -v "%cd%\RUN101":/usr/src/Climber/examples/RUN101 -it climberapp/climber-test:latest bash```.
-11. The previous command line should also run the container's bash line. Navigate to the mounted RUN101 folder in the container: ```cd usr/src/Climber/examples/RUN101```.
-12. Run Climber ```python3 climberrunner.py``` Docker should be running and climber should be ready to listen to grassopper.
-13. Go back to grasshopper and activate the Boolean component "START" (this should kick off grasshopper).
-14. go to the state.txt file and type "start"  (without the quotes) and save. start will kick off the grasshopper-climber loop and files should start appearing within the RUN101 folder.  
+9. Mount RUN101 folder which is found in the repository main path in the container using  ```docker run -v "%cd%\RUN101":/usr/src/Climber/examples/RUN101 -it climberapp/climber-test:latest bash```.
+10. The previous command line should also run the container's bash line. Navigate to the mounted RUN101 folder in the container: ```cd usr/src/Climber/examples/RUN101```.
+11. Run Climber ```python3 climberrunner.py``` Docker should be running and climber should be ready to listen to grassopper.
+12. Go back to grasshopper and activate the Boolean component "START" (this should kick off grasshopper).
+13. go to the state.txt file and type "start"  (without the quotes) and save. start will kick off the grasshopper-climber loop and files should start appearing within the RUN101 folder.  
 
+To simply run the container without mounting: run docker container ```docker run climberapp/climber-test:latest```.
