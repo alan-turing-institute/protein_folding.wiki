@@ -3,7 +3,7 @@
 <skip steps 1,2, 4-8 if you have already cloned the repository and pulled the docker container>
 1. Clone or Download the repository. (climber-Grasshoper branch)
 2. Open grasshopper and update the two input paths: (AMP state from within the RUN101 folder inside the downloaded repository),(data input from local machine).
-3. **open the state.txt inside the RUN101 folder in the repository folder and delete whatever is written there and save.**
+3. **Open the state.txt inside the RUN101 folder in the repository folder and delete whatever is written there and save.**
 4. Sign up and Download the latest SimTK Climber for **Linux** from the [SimTK](https://simtk.org/projects/climber) website.
 5. Extract the contents of the downloaded Climber to the "Climber" folder inside the cloned repository.
 6. Download and install Docker.
